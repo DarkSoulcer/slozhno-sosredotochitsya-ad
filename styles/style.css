@@ -81,7 +81,7 @@
 .header__theme-menu-button {
   min-inline-size: 70px;
   border: 1px solid transparent;
-  padding: 1.5px 12px;
+  padding: 3px 12px;
   color: var(--decor-color);
   font-size: 18px;
   line-height: 18px;
